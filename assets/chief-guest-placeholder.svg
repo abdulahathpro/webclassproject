@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Chief guest placeholder portrait">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f223e"/>
+      <stop offset="60%" stop-color="#16385f"/>
+      <stop offset="100%" stop-color="#0b1320"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="32" fill="url(#bg)"/>
+  <circle cx="480" cy="92" r="72" fill="url(#accent)" opacity="0.25"/>
+  <circle cx="126" cy="128" r="68" fill="#f4f7fb" opacity="0.14"/>
+  <path d="M126 175c-46 0-84 34-84 76v38h168v-38c0-42-38-76-84-76z" fill="#f4f7fb" opacity="0.18"/>
+  <rect x="52" y="286" width="496" height="86" rx="24" fill="#0a1730" opacity="0.78"/>
+  <path d="M286 86c0 31-25 56-56 56s-56-25-56-56 25-56 56-56 56 25 56 56z" fill="#f4f7fb" opacity="0.18"/>
+  <path d="M340 122h156" stroke="url(#accent)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M340 158h106" stroke="#b6c4d8" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <text x="300" y="343" font-family="Arial, sans-serif" font-size="24" fill="#f4f7fb" text-anchor="middle" opacity="0.9">Chief Guest Portrait Placeholder</text>
+</svg>

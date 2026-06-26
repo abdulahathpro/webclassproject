@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechFeast 2026 - a modern university tech festival experience with event details, schedule, contact, and gallery sections." />
+  <title>TechFeast 2026 | University Tech Festival</title>
+  <script>
+    (function () {
+      try {
+        const storedTheme = localStorage.getItem("techfeast-theme");
+        const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        const theme = storedTheme || (prefersLight ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.style.colorScheme = theme;
+      } catch (error) {
+        console.warn("Theme initialization failed", error);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-block">
+        <img class="brand-logo" src="assets/university-logo.svg" alt="University logo" />
+        <div>
+          <p class="brand-kicker">University of Eastern Innovation</p>
+          <h1>TechFeast 2026</h1>
+          <p class="brand-motto">Inspiring minds. Building tomorrow.</p>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div id="nav-links" class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#contact">Contact Us</a>
+          <a href="#faq">FAQ</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#sponsors">Sponsors</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+            <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+            <span class="theme-toggle__label">Dark</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section-card">
+        <div class="hero-copy">
+          <span class="event-tag">Annual University Tech Festival</span>
+          <h2>Tech Fest 2026</h2>
+          <p class="hero-description">
+            Experience a high-energy celebration of technology, innovation, sportsmanship, and campus creativity at TechFeast 2026.
+            Join us for live competitions, featured guests, and a day filled with unforgettable moments.
+          </p>
+
+          <div class="event-meta">
+            <div><strong>Date</strong><span>17 July 2026</span></div>
+            <div><strong>Time</strong><span>8:00 AM</span></div>
+            <div><strong>Location</strong><span>Kallady, Batticaloa</span></div>
+          </div>
+
+          <div class="countdown-card" aria-live="polite">
+            <p>Start</p>
+            <div class="countdown-grid">
+              <div><strong id="days">00</strong><span>Days</span></div>
+              <div><strong id="hours">00</strong><span>Hours</span></div>
+              <div><strong id="minutes">00</strong><span>Minutes</span></div>
+              <div><strong id="seconds">00</strong><span>Seconds</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="banner-card floating-card">
+            <div class="banner-glow"></div>
+            <p class="banner-label">Event Banner</p>
+            <h3>Innovation. Energy. Celebration.</h3>
+            <p>4 gradient layers, clean motion, and a modern festival atmosphere designed for quick loading and strong visual impact.</p>
+          </div>
+
+          <div class="guest-card section-card">
+            <span class="section-label">Chief Guest</span>
+            <img class="guest-photo" src="assets/gettyimages-479202895-612x612.jpg" alt="Chief Guest Portrait Placeholder" loading="lazy" />
+            <div>
+              <h3>Kumar Sangakkara</h3>
+              <p>Chief Guest & Keynote Speaker</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card overview-grid" aria-labelledby="event-overview-title">
+        <div>
+          <span class="section-label">Event Overview</span>
+          <h2 id="event-overview-title">A showcase of tech, talent, and campus spirit</h2>
+          <p>
+            TechFeast 2026 brings together students, faculty, and invited guests for a focused celebration of digital innovation,
+            team competitions, and curated experiences. The site is structured to stay fast, clear, and easy to navigate on mobile and desktop.
+          </p>
+        </div>
+
+        <div class="feature-list" aria-label="Highlights">
+          <article>
+            <h3>Tech Events</h3>
+            <p>Hack-style showcases, demo stations, and student-led innovation displays.</p>
+          </article>
+          <article>
+            <h3>Sports Schedule</h3>
+            <p>Morning and afternoon event slots with a compact, easy-to-scan timetable.</p>
+          </article>
+          <article>
+            <h3>Guest Spotlight</h3>
+            <p>Prominent guest card area for photo, role, and keynote details.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-card schedule-section" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <span class="section-label">Sports Event Schedule</span>
+          <h2 id="schedule-title">Program flow for the event day</h2>
+        </div>
+
+        <div class="schedule-table">
+          <div class="schedule-row schedule-head">
+            <span>Time</span>
+            <span>Activity</span>
+            <span>Venue</span>
+          </div>
+          <div class="schedule-row">
+            <span>8:00 AM</span>
+            <span>Opening ceremony and welcome address</span>
+            <span>Main Hall</span>
+          </div>
+          <div class="schedule-row">
+            <span>9:30 AM</span>
+            <span>Tech demonstrations and student showcase</span>
+            <span>Innovation Zone</span>
+          </div>
+          <div class="schedule-row">
+            <span>12:00 PM</span>
+            <span>Sports event heats and team activities</span>
+            <span>Sports Ground</span>
+          </div>
+          <div class="schedule-row">
+            <span>3:30 PM</span>
+            <span>Guest address and closing highlights</span>
+            <span>Auditorium</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-card gallery-section" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <span class="section-label">Gallery</span>
+          <h2 id="gallery-title">A preview of the campus energy</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-tile">
+            <img src="assets/images.jfif" alt="Gallery image 01" />
+          </article>
+          <article class="gallery-tile">
+            <img src="assets/images (2).jfif" alt="Gallery image 02" />
+          </article>
+          <article class="gallery-tile">
+            <img src="assets/images (1).jfif" alt="Gallery image 03" />
+          </article>
+          <article class="gallery-tile">
+            <img src="assets/WhatsApp Image 2026-06-26 at 10.39.08.jpeg" alt="Gallery image 04" />
+          </article>
+        </div>
+      </section>
+
+      <section id="sponsors" class="section-card sponsors-section" aria-labelledby="sponsors-title">
+        <div class="section-heading">
+          <span class="section-label">Sponsors</span>
+          <h2 id="sponsors-title">Partners supporting TechFeast 2026</h2>
+        </div>
+        <div class="sponsor-strip">
+          <span><img src="assets/download.png" alt="Sponsor One" /></span>
+          <span><img src="assets/download (1).png" alt="Sponsor Two" /></span>
+          <span><img src="assets/images (3).jfif" alt="Sponsor Three" /></span>
+          <span><img src="assets/images (4).jfif" alt="Sponsor Four" /></span>
+        </div>
+      </section>
+
+      <section id="faq" class="section-card faq-section" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <span class="section-label">FAQ</span>
+          <h2 id="faq-title">Quick answers for visitors</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Who can attend TechFeast 2026?</summary>
+            <p>Students, faculty members, invited guests, and registered participants are welcome.</p>
+          </details>
+          <details>
+            <summary>Is registration required?</summary>
+            <p>Registration details can be added later if needed. This version keeps the site ready for that flow.</p>
+          </details>
+          <details>
+            <summary>Will updates be posted here?</summary>
+            <p>Yes. This structure supports easy updates to schedule, map, sponsors, and event news.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" class="section-card contact-section" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <span class="section-label">Contact Us</span>
+          <h2 id="contact-title">Get in touch with the organizing team</h2>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your full name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              <span>Phone Number</span>
+              <input type="tel" name="phone" placeholder="+94 70 000 0000" />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Write your message..."></textarea>
+            </label>
+            <button type="submit" class="primary-button">Send Message</button>
+          </form>
+
+          <div class="contact-details">
+            <div class="contact-card">
+              <h3>Email Address</h3>
+              <p>info@techfeast2026.edu</p>
+            </div>
+            <div class="contact-card">
+              <h3>Phone</h3>
+              <p>+94 70 123 4567</p>
+            </div>
+            <div class="contact-card map-card">
+              <h3>Embedded Google Map</h3>
+              <div class="map-placeholder">
+                <img src="assets/images (5).jfif" alt="Google Map Embed Placeholder" />
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook">Facebook</a>
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="YouTube">YouTube</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 University of Eastern Innovation. All rights reserved.</p>
+      <div class="footer-icons" aria-label="Social media icons">
+        <span>Fb</span>
+        <span>Ig</span>
+        <span>Ln</span>
+        <span>Yt</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="University logo">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#0a1730"/>
+  <circle cx="128" cy="128" r="84" fill="url(#g)" opacity="0.95"/>
+  <path d="M74 97h108v18H74zm18 30h72v18H92zm18 30h36v18h-36z" fill="#07111f"/>
+  <path d="M128 54l20 30-20 12-20-12z" fill="#07111f" opacity="0.9"/>
+</svg>
